@@ -1,0 +1,1 @@
+![system-info]("https://chatgpt.com/s/m_68f2a77e12fc8191860bb2bff48f778d")
