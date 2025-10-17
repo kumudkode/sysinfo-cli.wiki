@@ -1,1 +1,1 @@
-![system-info](https://chatgpt.com/s/m_68f2a77e12fc8191860bb2bff48f778d)
+![system-info](https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2025/05/systemd-logo-linux-mascots.png?w=1600&h=900&fit=crop)
